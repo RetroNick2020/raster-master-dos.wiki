@@ -84,3 +84,86 @@ CREATING RESOURCE FILES
       FILE3.DAT DATA ADD
 
 
+
+
+
+       //////////     ////    /////////  //////////   ////////  //////////
+      ///      //   //  //   //             //       //        ///      //
+     //////////   ////////  /////////      //       //////    //////////
+    ///    //    //    //         //      //       //        ///    //
+   ///     ///  //    //   ////////      //       ////////  ///     ///
+
+
+               /////////////    //       //       //////////
+              ///         /    //       //       //       //
+             ///              //       //       //////////
+            ///              //       //       //
+           ///         /    //       //       //
+          /////////////    ///////  //       //
+
+
+
+
+INTRODUCTION                                                               
+
+ Raster Clip is a screen clipping utility for programmers.  PCX/BMP files
+ can be loaded clipped and saved in XGF format which can easily be loaded into
+ your programs using the supplied code.  Additional save formats (SPR/PPR) are
+ also included for Fastgraph users.
+
+REQUIREMENTS                                                               
+
+   Dos 3.1 or higher
+   EGA, VGA, or SVGA display card
+   Mouse
+
+FREEWARE                                                                   
+
+     This program is FREE, use it for what ever purpose you wish.
+
+USING THE RASTER CLIP                                                      
+
+ From the main menu you can open, save, clip, change screen modes, or
+ change the save/open format.  The default save/open format is PCX, you can
+ change that by selecting save with the <RIGHT> mouse button.  Other formats
+ include BMP, RAW, and PAL. Raster Clip also contains save only formats for
+ SPR/PPR (Fastgraph) and XGF. Use the supplied source code to display XGF files.
+
+ The clip option allows you to specify a portion of the screen that you can
+ use to import another files or save part of the screen.  The copy option can
+ also be used to duplicate the clipped area to different parts of the screen.
+ Select main to return to the main menu.
+
+
+ The mode option allows you to switch to different screen modes.  Use the
+ exit option to exit the program.
+
+ Raster Clip also allows you to execute script files.  From the command line
+ type RCLIP @FILE.  The @File must contain valid script commands that can be
+ executed to achieve most of functions available by Raster Clip.
+
+
+SCRIPT COMMANDS                                                            
+
+   '                                      Comment
+   SCREEN screen_mode                     Set Screen Mode
+   OPEN_PCX filename x y x2 y2                Read PCX file
+   SAVE_PCX filename x y x2 y2                Write PCX file
+   OPEN_BMP filename x y x2 y2                Read BMP file
+   SAVE_BMP filename x y x2 y2                Write BMP file
+   SAVE_PAL filename                          Write Palette file
+   OPEN_PAL filename                          Read Palette file
+   SAVE_XGF format filename x y x2 y2         Write XGF file
+            format = TP or TC or QB or QC
+
+   SAVE_SPR filename x y x2 y2                Write SPR file
+   SAVE_PPR filename x y x2 y2                Write PPR file
+   RUN filename                           execute an external program
+
+   screen_mode can be 320x200x16, 640x200x16, 640x350x16, 640x480x16,
+                      800x600x16, 1024x768x16, 320x200x256, 640x400x256,
+                      640x480x256, 800x600x256, 1024x768x256.
+
+
+
+
