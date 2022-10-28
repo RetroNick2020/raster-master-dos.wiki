@@ -145,8 +145,8 @@ USING THE RASTER CLIP
 
 SCRIPT COMMANDS                                                            
 
-   '                                      Comment
-   SCREEN screen_mode                     Set Screen Mode
+   '                                          Comment
+   SCREEN screen_mode                         Set Screen Mode
    OPEN_PCX filename x y x2 y2                Read PCX file
    SAVE_PCX filename x y x2 y2                Write PCX file
    OPEN_BMP filename x y x2 y2                Read BMP file
@@ -158,11 +158,11 @@ SCRIPT COMMANDS
 
    SAVE_SPR filename x y x2 y2                Write SPR file
    SAVE_PPR filename x y x2 y2                Write PPR file
-   RUN filename                           execute an external program
+   RUN filename                               execute an external program
 
-   screen_mode can be 320x200x16, 640x200x16, 640x350x16, 640x480x16,
-                      800x600x16, 1024x768x16, 320x200x256, 640x400x256,
-                      640x480x256, 800x600x256, 1024x768x256.
+  screen mode can be 320x200x16, 640x200x16, 640x350x16, 640x480x16,
+                     800x600x16, 1024x768x16, 320x200x256, 640x400x256,
+                     640x480x256, 800x600x256, 1024x768x256.
 
 
 
