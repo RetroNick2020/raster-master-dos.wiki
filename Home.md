@@ -143,22 +143,22 @@ USING THE RASTER CLIP
  executed to achieve most of functions available by Raster Clip.
 
 
-SCRIPT COMMANDS                                                            
+* SCRIPT COMMANDS                                                            
 
-   '                                          Comment
-   SCREEN screen_mode                         Set Screen Mode
-   OPEN_PCX filename x y x2 y2                Read PCX file
-   SAVE_PCX filename x y x2 y2                Write PCX file
-   OPEN_BMP filename x y x2 y2                Read BMP file
-   SAVE_BMP filename x y x2 y2                Write BMP file
-   SAVE_PAL filename                          Write Palette file
-   OPEN_PAL filename                          Read Palette file
-   SAVE_XGF format filename x y x2 y2         Write XGF file
-            format = TP or TC or QB or QC
+*    '                                          Comment
+*    SCREEN screen_mode                         Set Screen Mode
+*    OPEN_PCX filename x y x2 y2                Read PCX file
+*    SAVE_PCX filename x y x2 y2                Write PCX file
+*    OPEN_BMP filename x y x2 y2                Read BMP file
+*    SAVE_BMP filename x y x2 y2                Write BMP file
+*    SAVE_PAL filename                          Write Palette file
+*    OPEN_PAL filename                          Read Palette file
+*    SAVE_XGF format filename x y x2 y2         Write XGF file
+*             format = TP or TC or QB or QC
 
-   SAVE_SPR filename x y x2 y2                Write SPR file
-   SAVE_PPR filename x y x2 y2                Write PPR file
-   RUN filename                               execute an external program
+*    SAVE_SPR filename x y x2 y2                Write SPR file
+*    SAVE_PPR filename x y x2 y2                Write PPR file
+*    RUN filename                               execute an external program
 
   screen mode can be 320x200x16, 640x200x16, 640x350x16, 640x480x16,
                      800x600x16, 1024x768x16, 320x200x256, 640x400x256,
